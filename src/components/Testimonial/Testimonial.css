@@ -1,0 +1,212 @@
+.main-testimonial-container{
+    width: 100% ;
+    background-color: white;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 50px auto 80px;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+}
+
+/* LEFT SIDE - testimonial video block */
+.testimonial-video {
+  position: relative;
+  width: 300px;
+  aspect-ratio: 9 / 16;
+  border-radius: 20px;
+  overflow: hidden;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent 45%);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.testimonial-video video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  border-radius: 20px;
+  pointer-events: none; /* so controls don't show and can't click on video */
+}
+
+/* Play icon - white triangle */
+.play-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 60px;
+  height: 70px;
+  background: transparent;
+  border-style: solid;
+  border-width: 17.5px 0 17.5px 30px;
+  border-color: transparent transparent transparent white;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 0 1px rgba(0, 0, 0, 0.6));
+}
+
+.testimonial-text {
+  position: relative;
+  z-index: 2;
+  color: white;
+  padding: 28px 26px 26px;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.testimonial-text::before {
+  content: "“";
+  position: absolute;
+  left: 10px;
+  top: 5px;
+  font-size: 32px;
+  font-weight: 600;
+  opacity: 0.3;
+  font-family: serif;
+  user-select: none;
+}
+
+.testimonial-footer {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  opacity: 0.7;
+  color: white;
+  padding-left: 26px;
+  padding-bottom: 14px;
+  user-select: none;
+}
+
+/* Testing to visually block the video below play */
+/* .testimonial-video:hover video {
+    filter: brightness(70%);
+  } */
+
+/* RIGHT SIDE - tagline and button & rating */
+.content-right {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.heading {
+  font-weight: 700;
+  font-size: 3.4rem;
+  line-height: 1.1;
+  color: #222222;
+  max-width: 16ch;
+}
+
+.btn-primary {
+  background-color: #004232;
+  color: white;
+  width: max-content;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: none;
+  user-select: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.28s ease;
+}
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: #0a5e42;
+  outline-offset: 2px;
+}
+
+/* Trustpilot area */
+.trustpilot-rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #3f3f3f;
+  user-select: none;
+  font-weight: 500;
+}
+
+.trustpilot-icon {
+  height: 18px;
+  width: 18px;
+  fill: #058a4b;
+  flex-shrink: 0;
+}
+.trustpilot-excellent {
+  font-weight: 600;
+  color: #737373;
+}
+
+/* BOTTOM - buttons for switching testimonial */
+.testimonial-buttons {
+  margin-top: 34px;
+  display: flex;
+  gap: 14px;
+}
+
+.testimonial-button {
+  padding: 8px 26px;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 500;
+  background-color: #fffefb;
+  border: 1.2px solid #dcdcdc;
+  color: #262626;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease, border-color 0.28s ease;
+}
+
+.testimonial-button[aria-pressed="true"] {
+  border-color: #047149;
+  color: #047149;
+  font-weight: 700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    max-width: 95vw;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    gap: 40px;
+  }
+  .testimonial-video {
+    margin: 0 auto;
+    width: 260px;
+    aspect-ratio: 9 / 16;
+  }
+  .content-right {
+    max-width: 100%;
+    text-align: center;
+    order: 3;
+  }
+  .testimonial-buttons {
+    justify-content: center;
+  }
+  .heading {
+    font-size: 2.6rem;
+    max-width: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .testimonial-video {
+    width: 220px;
+  }
+}

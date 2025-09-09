@@ -1,0 +1,178 @@
+
+
+footer {
+  background: #fafafa;
+  border-top: 1px solid #e5e5e5;
+  padding: 40px 20px;
+}
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+.footer-section h3 {
+  color: #00853f;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.footer-section p {
+  margin-bottom: 15px;
+  color: #444;
+}
+.footer-section strong {
+  color: #00853f;
+}
+.footer-section span {
+  color: #777;
+}
+.footer-section ul {
+  list-style: none;
+}
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+.footer-section ul li a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.2s;
+}
+.footer-section ul li a:hover {
+  color: #00853f;
+}
+.footer-section h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* ---------------- Legal Logos ---------------- */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #e5e5e5;
+}
+.footer-bottom img {
+  width: 50px;
+  height: auto;
+}
+
+/* ---------------- Responsive ---------------- */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom {
+    justify-content: center;
+  }
+}
+
+/* Bottom Logos */
+
+.bottom-logo-cover {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+.bottom-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 7px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Social Links Container */
+.social-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+  justify-content: flex-start;
+}
+.social-links a {
+  text-decoration: none;
+  display: inline-flex;
+  width: 26px;
+  height: 26px;
+  fill: #333;
+  transition: fill 0.3s ease;
+}
+.social-links a:hover,
+.social-links a:focus {
+  fill: #005fcc;
+  outline: none;
+}
+/* Paragraphs for the disclaimers */
+.disclaimer-text p {
+  margin-bottom: 1rem;
+  font-size: 0.86rem;
+  color: #333;
+}
+/* Superscript numbering styled */
+sup {
+  font-size: 0.7rem;
+  vertical-align: super;
+  position: relative;
+  top: -0.2em;
+  line-height: 1;
+  color: #555;
+  cursor: default;
+}
+/* Links inside disclaimer small and subtle */
+.disclaimer-text a {
+  color: #005fcc;
+  text-decoration: underline;
+}
+.disclaimer-text a:hover,
+.disclaimer-text a:focus {
+  color: #003d99;
+  outline: none;
+}
+hr {
+  margin: 2.5rem 0 3rem 0;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+/* Footer legal text with smaller font and subtle color */
+.footer-legal {
+  font-size: 0.82rem;
+  color: #444;
+  line-height: 1.45;
+}
+.footer-legal p {
+  margin-bottom: 1rem;
+}
+/* Small line breaks between different legal text groups */
+.footer-legal p:not(:last-child) {
+  margin-bottom: 1rem;
+}
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  body {
+    margin: 1.5rem 1rem 2rem 1rem;
+    font-size: 14px;
+  }
+  .social-links {
+    gap: 1rem;
+    margin-bottom: 1.6rem;
+  }
+}
+
+.footer-bottom a {
+color:  black;
+text-decoration: none;
+font-size: 0.8rem;
+}
