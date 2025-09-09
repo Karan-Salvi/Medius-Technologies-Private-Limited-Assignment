@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const Hero = () => {
   return (
-    <main className="main-hero-container">
+    <main className="main-hero-container ">
       <section className="hero">
         <h1 className="h1">
           The first <br />
@@ -28,10 +28,11 @@ const Hero = () => {
         style={{
           width: "100%",
           display: "flex",
+          marginTop: "20px",
           justifyContent: "center",
         }}
       >
-        <Image src="/images/demo.webp" width={550} height={350} alt=""></Image>
+        <Image src="/images/demo.webp" width={600} height={400} style={{bottom: "0px"}} alt=""></Image>
       </div>
     </main>
   );

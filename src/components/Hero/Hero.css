@@ -11,20 +11,20 @@
   --radius: 18px;
 }
 
-.main-hero-container{
-  background: linear-gradient(
-    180deg,
-    #004030 0%,     /* deep green top */
-    #005f43 40%,    /* medium green */
-    #00b35a 75%,    /* bright green */
-    #00e676 100%    /* neon-ish green bottom */
-  );
-}
-
 .hero {
-  padding-top: 12px;
+  padding-top: 38px;
   text-align: center;
   color: white;
+}
+
+.main-hero-container {
+  background: linear-gradient(
+    180deg,
+    #004030 0%,
+    /* deep green top */ #005f43 40%,
+    /* medium green */ #00b35a 75%,
+    /* bright green */ #00e676 100% /* neon-ish green bottom */
+  );
 }
 
 .h1 {

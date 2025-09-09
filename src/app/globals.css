@@ -6,12 +6,6 @@
 
 body {
   font-family: Arial, sans-serif;
-  background: linear-gradient(
-    180deg,
-    #004030 0%,     /* deep green top */
-    #005f43 40%,    /* medium green */
-    #00b35a 75%,    /* bright green */
-    #00e676 100%    /* neon-ish green bottom */
-  );
+  
   color: white;
 }
